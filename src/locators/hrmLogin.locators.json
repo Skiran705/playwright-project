@@ -1,0 +1,15 @@
+{
+  "usernameInput": {
+    "locatorType": "getByPlaceholder",
+    "value": "Username"
+  },
+  "passwordInput": {
+    "locatorType": "getByPlaceholder",
+    "value": "Password"
+  },
+  "loginButton": {
+    "locatorType": "getByRole",
+    "role": "button",
+    "value": "Login"
+  }
+}

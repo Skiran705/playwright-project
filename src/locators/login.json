@@ -1,0 +1,17 @@
+{
+    "username":{
+        "locatorType":"getbyrole",
+        "role":"textbox",
+        "value":"Username"        
+    },
+    "password":{
+        "locatorType":"getbyrole",
+        "role":"textbox",
+        "value":"Password"
+    },
+    "loginButton":{
+        "locatorType":"getbyrole",
+        "role":"button",
+        "value":"Login"
+    }
+}

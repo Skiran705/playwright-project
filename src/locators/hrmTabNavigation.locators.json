@@ -1,0 +1,52 @@
+{
+	"dashboardLink": {
+		"locatorType": "getByRole",
+		"role": "link",
+		"value": "Dashboard"
+	},
+	"adminLink": {
+		"locatorType": "getByRole",
+		"role": "link",
+		"value": "Admin"
+	},
+	"pimLink": {
+		"locatorType": "getByRole",
+		"role": "link",
+		"value": "PIM"
+	},
+	"leaveLink": {
+		"locatorType": "getByRole",
+		"role": "link",
+		"value": "Leave"
+	},
+	"timeLink": {
+		"locatorType": "getByRole",
+		"role": "link",
+		"value": "Time"
+	},
+	"recruitmentLink": {
+		"locatorType": "getByRole",
+		"role": "link",
+		"value": "Recruitment"
+	},
+	"myInfoLink": {
+		"locatorType": "getByRole",
+		"role": "link",
+		"value": "My Info"
+	},
+	"performanceLink": {
+		"locatorType": "getByRole",
+		"role": "link",
+		"value": "Performance"
+	},
+	"directoryLink": {
+		"locatorType": "getByRole",
+		"role": "link",
+		"value": "Directory"
+	},
+	"maintenanceLink": {
+		"locatorType": "getByRole",
+		"role": "link",
+		"value": "Maintenance"
+	}
+}
